@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T10:52:00.188Z",
+        "reason": "img#shImg src vacio es el visor de fotos (sheet), JS le pone el src al abrirlo; no es una imagen rota"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "en/index.html"
+        ],
+        "createdAt": "2026-12-06T10:52:00.462Z",
+        "reason": "img#shImg src vacio es el visor de fotos (sheet), JS le pone el src al abrirlo; no es una imagen rota"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "es/index.html"
+        ],
+        "createdAt": "2026-12-06T10:52:00.731Z",
+        "reason": "img#shImg src vacio es el visor de fotos (sheet), JS le pone el src al abrirlo; no es una imagen rota"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "de/index.html"
+        ],
+        "createdAt": "2026-12-06T10:52:01.031Z",
+        "reason": "img#shImg src vacio es el visor de fotos (sheet), JS le pone el src al abrirlo; no es una imagen rota"
+      }
+    ]
+  }
+}

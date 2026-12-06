@@ -5,3 +5,4 @@ node_modules/
 .htmlvalidate.json
 __pycache__/
 .claude/
+.impeccable/hook.cache.json
